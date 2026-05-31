@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QUIZ — Web Dev Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Theme toggle (light / dark) -->
+  <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark/light mode">🌙</button>
+
+  <h1 class="quiz-heading">QUIZ</h1>
+
+  <div class="quiz-card">
+    <!-- Question view -->
+    <div id="quizView">
+      <div class="quiz-progress">
+        <span id="progressLabel">Question 1 of 5</span>
+        <div class="progress-track">
+          <div id="progressFill" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <p id="questionText" class="question-text"></p>
+      <div id="optionsGrid" class="options-grid"></div>
+
+      <div class="nav-row">
+        <button id="prevBtn" class="nav-btn">← Previous</button>
+        <button id="nextBtn" class="nav-btn primary">Next →</button>
+      </div>
+    </div>
+
+    <!-- Result view -->
+    <div id="resultView" class="result-section" style="display:none;">
+      <div class="score-badge">
+        <span id="scoreNum" class="score-num">0</span>
+        <span id="scoreDen" class="score-den">/5</span>
+      </div>
+      <p id="feedback" class="feedback"></p>
+      <div id="reviewList" class="review-list"></div>
+      <button id="tryAgainBtn" class="try-again-btn">Try Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
